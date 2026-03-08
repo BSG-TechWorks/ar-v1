@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#1a1a1a" />
+    <meta name="description" content="Free AR GPS Navigation" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <title>AR Nav Free</title>
+    
+    <!-- A-Frame -->
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+    
+    <!-- LocAR.js - Modern AR.js location-based fork -->
+    <script src="https://cdn.jsdelivr.net/npm/locar@1.0.0/dist/locar.min.js"></script>
+    
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+        overflow: hidden;
+      }
+      
+      /* Leaflet CSS for fallback map */
+      @import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

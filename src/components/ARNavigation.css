@@ -1,0 +1,81 @@
+.ar-navigation {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.ar-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.ar-overlay > * {
+  pointer-events: auto;
+}
+
+.btn-exit {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 15px 25px;
+  background: rgba(255, 68, 68, 0.9);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.btn-map {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 30px;
+  background: rgba(45, 45, 45, 0.9);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.turn-info {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px 30px;
+  border-radius: 12px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+.turn-instruction {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffa500;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.turn-distance {
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+}
+
+a-scene {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
